@@ -50,5 +50,10 @@ public class UpdateCollectibleCount : MonoBehaviour
 
         // Update the collectible count display
         collectibleText.text = $"Collectibles remaining: {totalCollectibles}";
+
+        if (totalCollectibles == 0)
+        {
+            collectibleText.text = "All collectibles collected!";
+        }
     }
 }
