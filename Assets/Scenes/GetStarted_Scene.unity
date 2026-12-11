@@ -2081,6 +2081,55 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e42ada2c1e0e74736940be821b5ebe21, type: 3}
+--- !u!1 &666828215
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 666828217}
+  - component: {fileID: 666828216}
+  m_Layer: 0
+  m_Name: Arbre_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &666828216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666828215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d890bc8912cfa240b043b473658eec0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  graine: 42
+  utiliserGraineFixe: 0
+  bois: {r: 0.38, g: 0.22, b: 0.11, a: 1}
+  feuillesFoncees: {r: 1, g: 0.3872941, b: 0, a: 1}
+  feuillesClaires: {r: 0, g: 1, b: 0.16466069, a: 1}
+--- !u!4 &666828217
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666828215}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -7.08, y: 4.98, z: 4.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &675545708
 GameObject:
   m_ObjectHideFlags: 0
@@ -3086,6 +3135,55 @@ MonoBehaviour:
   - {fileID: 1693365451}
   - {fileID: 89533992}
   - {fileID: 2012769501}
+--- !u!1 &954139301
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 954139303}
+  - component: {fileID: 954139302}
+  m_Layer: 0
+  m_Name: Arbre
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &954139302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954139301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d890bc8912cfa240b043b473658eec0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  graine: 42
+  utiliserGraineFixe: 0
+  bois: {r: 0.38, g: 0.22, b: 0.11, a: 1}
+  feuillesFoncees: {r: 0.014359593, g: 0, b: 1, a: 1}
+  feuillesClaires: {r: 1, g: 0.0039215684, b: 0.6389126, a: 1}
+--- !u!4 &954139303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954139301}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -7.08, y: 4.98, z: -0.01}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &989685934
 GameObject:
   m_ObjectHideFlags: 0
@@ -7587,3 +7685,5 @@ SceneRoots:
   - {fileID: 768176706}
   - {fileID: 1175232958}
   - {fileID: 952871929}
+  - {fileID: 954139303}
+  - {fileID: 666828217}
