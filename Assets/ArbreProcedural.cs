@@ -45,6 +45,7 @@ public class ArbreProcedural : MonoBehaviour
         CreerFeuillage(Vector3.up * hauteur, hasard);
     }
 
+    // Crée un cylindre entre les deux points pour former le tronc ou une branche.
     private void CreerSegment(Vector3 depart, Vector3 arrivee, float diametre)
     {
         GameObject segment = CreerForme(PrimitiveType.Cylinder, bois);
@@ -55,6 +56,7 @@ public class ArbreProcedural : MonoBehaviour
         segment.transform.localScale = new Vector3(diametre, direction.magnitude / 2f, diametre);
     }
 
+    // Place un rond de feuilles dont la taille et la teinte sont tirées à partir de la graine.
     private void CreerFeuillage(Vector3 position, System.Random hasard)
     {
         float taille = Tirer(hasard, 0.8f, 1.5f);
@@ -66,12 +68,13 @@ public class ArbreProcedural : MonoBehaviour
         feuillage.transform.localScale = new Vector3(taille, taille * 0.8f, taille);
     }
 
+    // Crée une primitive, l’attache à l’arbre et lui applique la couleur demandée.
     private GameObject CreerForme(PrimitiveType forme, Color couleur)
     {
         GameObject objet = GameObject.CreatePrimitive(forme);
         objet.transform.SetParent(transform, false);
 
-        // L’arbre est décoratif. Ses formes n’interagissent pas avec le joueur.
+        // Désactive le collider de cet élément décoratif.
         objet.GetComponent<Collider>().enabled = false;
 
         var proprietes = new MaterialPropertyBlock();
